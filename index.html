@@ -1,0 +1,344 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>InstaBoost | Free Followers</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: #080808;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    width: 300px;
+    height: 300px;
+    background: #d62976;
+    filter: blur(140px);
+    opacity: .45;
+    top: -100px;
+    left: -100px;
+    pointer-events: none;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    width: 300px;
+    height: 300px;
+    background: #4f5bd5;
+    filter: blur(140px);
+    opacity: .45;
+    bottom: -100px;
+    right: -100px;
+    pointer-events: none;
+}
+
+.container {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 440px;
+    padding: 32px 23px;
+    text-align: center;
+    background: rgba(255,255,255,.055);
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: 27px;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 20px 70px rgba(0,0,0,.45);
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 23px;
+    font-weight: 700;
+    margin-bottom: 32px;
+}
+
+.logo i {
+    font-size: 30px;
+    background: linear-gradient(
+        45deg,
+        #feda75,
+        #fa7e1e,
+        #d62976,
+        #962fbf,
+        #4f5bd5
+    );
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.tag {
+    display: inline-block;
+    padding: 8px 16px;
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #ff8cba;
+    background: rgba(214,41,118,.12);
+    border: 1px solid rgba(214,41,118,.25);
+    border-radius: 30px;
+    margin-bottom: 22px;
+}
+
+h1 {
+    font-size: 38px;
+    line-height: 1.2;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+.gradient {
+    background: linear-gradient(
+        45deg,
+        #feda75,
+        #fa7e1e,
+        #d62976,
+        #962fbf
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.subtitle {
+    color: #aaa;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 27px;
+}
+
+.counter {
+    padding: 22px 15px;
+    background: rgba(255,255,255,.045);
+    border: 1px solid rgba(255,255,255,.09);
+    border-radius: 18px;
+    margin-bottom: 23px;
+}
+
+.counter-label {
+    font-size: 10px;
+    color: #aaa;
+    letter-spacing: 1.2px;
+}
+
+.counter h2 {
+    font-size: 48px;
+    font-weight: 800;
+    margin: 5px 0;
+}
+
+.counter p {
+    font-size: 11px;
+    color: #888;
+}
+
+.features {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.feature {
+    flex: 1;
+    padding: 14px 5px;
+    border-radius: 13px;
+    background: rgba(255,255,255,.05);
+    color: #ccc;
+    font-size: 10px;
+}
+
+.feature i {
+    display: block;
+    font-size: 20px;
+    margin-bottom: 9px;
+    color: #ed4b91;
+}
+
+.btn {
+    width: 100%;
+    min-height: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 13px;
+    background: linear-gradient(
+        100deg,
+        #feda75,
+        #fa7e1e,
+        #d62976,
+        #962fbf
+    );
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: 0 8px 25px rgba(214,41,118,.25);
+    transition: .25s;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(214,41,118,.4);
+}
+
+.btn:active {
+    transform: scale(.97);
+}
+
+.note {
+    font-size: 10px;
+    color: #777;
+    line-height: 1.8;
+    margin-top: 19px;
+}
+
+.footer {
+    border-top: 1px solid rgba(255,255,255,.08);
+    padding-top: 20px;
+    margin-top: 27px;
+    color: #666;
+    font-size: 10px;
+}
+
+@media(max-width:380px) {
+    h1 {
+        font-size: 32px;
+    }
+
+    .container {
+        padding: 26px 17px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main class="container">
+
+    <div class="logo">
+        <i class="fa-brands fa-instagram"></i>
+        InstaBoost
+    </div>
+
+    <div class="tag">
+        ✨ SPECIAL FREE OFFER
+    </div>
+
+    <h1>
+        GET UPTO
+        <span class="gradient">1000</span>
+        FOLLOWERS
+        <span class="gradient">FOR FREE</span>
+    </h1>
+
+    <p class="subtitle">
+        Take your Instagram presence to the next level.
+        Discover our free follower growth offer.
+    </p>
+
+    <div class="counter">
+
+        <div class="counter-label">
+            YOUR GROWTH OPPORTUNITY
+        </div>
+
+        <h2 class="gradient" id="count">0+</h2>
+
+        <p>Potential Instagram Followers</p>
+
+    </div>
+
+    <div class="features">
+
+        <div class="feature">
+            <i class="fa-solid fa-gift"></i>
+            100% Free
+        </div>
+
+        <div class="feature">
+            <i class="fa-solid fa-bolt"></i>
+            Easy Steps
+        </div>
+
+        <div class="feature">
+            <i class="fa-solid fa-shield-halved"></i>
+            Safe Access
+        </div>
+
+    </div>
+
+    <!-- CONTINUE BUTTON -->
+
+    <a href="./free.html" class="btn" id="continueBtn">
+
+        <i class="fa-brands fa-instagram"></i>
+
+        CONTINUE WITH INSTAGRAM
+
+        <i class="fa-solid fa-arrow-right"></i>
+
+    </a>
+
+    <p class="note">
+        Independent promotional page.
+        Never share your Instagram password.
+        Follower growth is not guaranteed.
+    </p>
+
+    <div class="footer">
+        © 2026 InstaBoost • All Rights Reserved
+    </div>
+
+</main>
+
+<script>
+const counter = document.getElementById("count");
+
+let current = 0;
+const target = 1000;
+
+const timer = setInterval(() => {
+
+    current += 25;
+
+    if (current >= target) {
+        current = target;
+        clearInterval(timer);
+    }
+
+    counter.textContent =
+        current.toLocaleString() + "+";
+
+}, 25);
+</script>
+
+</body>
+</html>
