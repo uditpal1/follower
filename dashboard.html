@@ -1,0 +1,280 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Thank You | InstaBoost</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: #090909;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    width: 350px;
+    height: 350px;
+    top: -100px;
+    left: -100px;
+    background: #d62976;
+    filter: blur(150px);
+    opacity: .5;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    width: 350px;
+    height: 350px;
+    bottom: -100px;
+    right: -100px;
+    background: #4f5bd5;
+    filter: blur(150px);
+    opacity: .5;
+}
+
+.container {
+    position: relative;
+    width: 100%;
+    max-width: 440px;
+    padding: 35px 24px;
+    text-align: center;
+    border-radius: 28px;
+    background: rgba(255,255,255,.055);
+    border: 1px solid rgba(255,255,255,.12);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 20px 70px rgba(0,0,0,.4);
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 700;
+    margin-bottom: 35px;
+}
+
+.logo i {
+    margin-right: 8px;
+    background: linear-gradient(
+        45deg,
+        #feda75,
+        #fa7e1e,
+        #d62976,
+        #962fbf,
+        #4f5bd5
+    );
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.success-icon {
+    width: 90px;
+    height: 90px;
+    margin: auto;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    background: linear-gradient(
+        135deg,
+        #feda75,
+        #fa7e1e,
+        #d62976,
+        #962fbf
+    );
+    box-shadow: 0 10px 35px rgba(214,41,118,.3);
+    animation: pop .7s ease;
+}
+
+@keyframes pop {
+    0% {
+        transform: scale(.3);
+        opacity: 0;
+    }
+    70% {
+        transform: scale(1.15);
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+h1 {
+    font-size: 34px;
+    margin-top: 25px;
+    font-weight: 800;
+}
+
+.gradient {
+    background: linear-gradient(
+        90deg,
+        #feda75,
+        #fa7e1e,
+        #d62976,
+        #962fbf
+    );
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.subtitle {
+    color: #aaa;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-top: 12px;
+}
+
+.delivery-card {
+    margin-top: 30px;
+    padding: 24px 15px;
+    border-radius: 19px;
+    background: rgba(255,255,255,.055);
+    border: 1px solid rgba(255,255,255,.1);
+}
+
+.delivery-icon {
+    font-size: 27px;
+    color: #ed4b91;
+    margin-bottom: 10px;
+}
+
+.delivery-card h2 {
+    font-size: 35px;
+    font-weight: 800;
+    margin: 5px 0;
+}
+
+.delivery-card p {
+    font-size: 12px;
+    color: #aaa;
+}
+
+.status {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 25px;
+    padding: 10px 17px;
+    border-radius: 50px;
+    font-size: 11px;
+    color: #f4b7d2;
+    background: rgba(214,41,118,.12);
+    border: 1px solid rgba(214,41,118,.25);
+}
+
+.dot {
+    width: 7px;
+    height: 7px;
+    background: #ed4b91;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #ed4b91;
+}
+
+.message {
+    margin-top: 25px;
+    font-size: 12px;
+    color: #999;
+    line-height: 1.9;
+}
+
+.footer {
+    margin-top: 35px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,.08);
+    font-size: 10px;
+    color: #666;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="logo">
+        <i class="fa-brands fa-instagram"></i>
+        InstaBoost
+    </div>
+
+    <div class="success-icon">
+        <i class="fa-solid fa-check"></i>
+    </div>
+
+    <h1>
+        Thank <span class="gradient">You!</span>
+    </h1>
+
+    <p class="subtitle">
+        Thank you for choosing InstaBoost.
+        Your free follower offer information is ready.
+    </p>
+
+    <div class="delivery-card">
+
+        <div class="delivery-icon">
+            <i class="fa-solid fa-users"></i>
+        </div>
+
+        <p>YOUR FOLLOWER OFFER</p>
+
+        <h2 class="gradient">1000</h2>
+
+        <p>Instagram Followers</p>
+
+        <br>
+
+        <div class="delivery-icon">
+            <i class="fa-solid fa-clock"></i>
+        </div>
+
+        <h2>24 HRS</h2>
+
+        <p>Estimated delivery window</p>
+
+    </div>
+
+    <div class="status">
+        <span class="dot"></span>
+        THANK YOU FOR YOUR INTEREST
+    </div>
+
+    <p class="message">
+        We appreciate your support!
+
+        <br>
+
+        Actual follower delivery depends on
+        service availability and confirmation.
+    </p>
+
+    <div class="footer">
+        © 2026 InstaBoost • Independent promotional page
+    </div>
+
+</div>
+
+</body>
+</html>
